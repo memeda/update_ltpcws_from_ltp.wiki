@@ -1,1 +1,1 @@
-<div style="text-align=center">memeda/update_ltpcws_from_ltp</div>
+<div style="text-align:center">memeda/update_ltpcws_from_ltp</div>
