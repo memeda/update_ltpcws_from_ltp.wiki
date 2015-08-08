@@ -22,7 +22,7 @@
 
 # code logic
 
-![update ltpcws from ltp workflow sketch](https://github.com/memeda/update_ltpcws_from_ltp/img/update_ltpcws_from_ltp_workflow_sketch.jpg)
+![update ltpcws from ltp workflow sketch](http://memeda.github.io/assets/img/20150808/update_ltpcws_from_ltp_workflow_sketch.jpg)
 
 1. ./repo_config
 
