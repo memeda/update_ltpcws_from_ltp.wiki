@@ -22,6 +22,8 @@
 
 # code logic
 
+![update ltpcws from ltp workflow sketch](https://github.com/memeda/update_ltpcws_from_ltp/img/update_ltpcws_from_ltp_workflow_sketch.jpg)
+
 1. ./repo_config
 
     定义了本地仓库的地址`LTP_REPO_PATH` , `LTPCWS_REPO_PATH` . 这个地址下，可以是空目录，也可以指向仓库。
@@ -154,6 +156,5 @@
             ]
         }
     }
-
 
 
